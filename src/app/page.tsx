@@ -1,0 +1,23 @@
+
+import  AnimatedTooltips from "@/components/AnimatedTooltips";
+import FeaturedCourses from "@/components/FeaturedCourses";
+import FeaturedWabinar from "@/components/FeaturedWabinar";
+import Footer from "@/components/Footer";
+import HeroSection from "@/components/HeroSection";
+import Testimonial from "@/components/Testimonial";
+import WhyChooseUs from "@/components/WhyChooseUs";
+
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-black/[0.96] antialiased bg-grid-white/[0.02]">
+    <HeroSection/>
+    <FeaturedCourses/>
+    <WhyChooseUs/>
+    <Testimonial/>
+    <FeaturedWabinar/>
+    <AnimatedTooltips/>
+     <Footer/>
+    </div>
+  );
+}
